@@ -6,30 +6,14 @@
 const produtos = [
 
     {
-        id: 1,
-        nome: "Camiseta Vintage",
-        publico: "masculino",
-        categoria: "camisetas",
-        preco: 45.00,
-        descricao: "Camiseta estilo casual.",
-        imagem: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80",
-        personalizavel: true,
-        personalizacoes: [
-            "Aplicação de estampa",
-            "Detalhes decorativos",
-            "Outra ideia personalizada"
-]
-    },
-
-    {
         id: 2,
-        nome: "Saia Vintage",
+        nome: "Blusa Vinho",
         publico: "feminino",
-        categoria: "saias",
-        preco: 59.90,
-        descricao: "Saia clássica com estilo atemporal.",
-        imagem: "https://images.unsplash.com/photo-1583496661160-fb5886a13d44?auto=format&fit=crop&w=600&q=80",
-        personalizavel: true
+        categoria: "blusas",
+        preco: 55.00,
+        descricao: "Blusa vinho em tecido transparente, estampa floral dourada, decote V e mangas flare.",
+        imagem: src="imagens/blusaVinho.jpg",
+        personalizavel: false
     },
 
     {
@@ -38,43 +22,100 @@ const produtos = [
         publico: "feminino",
         categoria: "cropped",
         preco: 35.00,
-        descricao: "Cropped confortável e versátil.",
+        descricao: "Cropped meia manga, com gola, bolso e botões na frente",
         imagem: "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=600&q=80",
         personalizavel: true
     },
 
     {
         id: 4,
-        nome: "Calça Jeans",
+        nome: "Conjunto Jeans",
         publico: "unissex",
-        categoria: "calcas",
-        preco: 75.00,
-        descricao: "Calça jeans de segunda mão.",
-        imagem: "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80",
-        personalizavel: true
+        categoria: "conjuntos",
+        preco: 47.00,
+        descricao: "Conjunto upcycled em jeans, composto por corset, bucket hat e bolsa. Confeccionado com retalhos de diferentes lavagens.",
+         imagem: src="imagens/conjunto.jpg",
+        personalizavel: false
     },
 
     {
         id: 5,
-        nome: "Vestido Floral",
+        nome: "Vestido Vermelho",
         publico: "feminino",
         categoria: "vestidos",
-        preco: 89.90,
-        descricao: "Vestido floral com estilo delicado.",
-        imagem: "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=600&q=80",
+        preco: 70.00,
+        descricao: "Vestido vermelho com renda, estilo delicado.",
+        imagem: src="imagens/vestido.jpg",
         personalizavel: true
     },
 
-    {
+
+   {
         id: 6,
-        nome: "Sapato Vintage",
+        nome: "Blusa Y2K",
         publico: "feminino",
-        categoria: "sapatos",
-        preco: 69.90,
-        descricao: "Sapato vintage para compor seu look.",
-        imagem: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80",
+        categoria: "blusas",
+        preco: 65.00,
+        descricao: "Blusa branca estampada com modelagem ombro a ombro e mangas longas.",
+        imagem: src="imagens/blusaBranca.jpg",
+        personalizavel: true
+    },
+
+     {
+        id: 7,
+        nome: "Blusa Canelada",
+        publico: "feminino",
+        categoria: "saias",
+        preco: 25.00,
+        descricao: "Blusa canelada vinho sem mangas, com gola alta.",
+        imagem: src="imagens/blusaCanelada.jpg",
+        personalizavel: true
+    },
+    
+  
+     {
+        id: 8,
+        nome: "Conjunto Jeans Botões ",
+        publico: "feminino",
+        categoria: "conjunto",
+        preco: 50.00,
+        descricao: "Conjunto cinza risca de giz, composto por blusa acinturada de gola alta, mangas curtas bufantes e saia plissada. Aplicações de botões variados por toda a peça.",
+        imagem: src="imagens/conjuntoBotoes.jpg",
         personalizavel: false
-    }
+    },
+
+     {
+        id: 9,
+        nome: "Jaqueta de couro feminina",
+        publico: "feminino",
+        categoria: "jaqueta",
+        preco: 65.00,
+        descricao: "Jaqueta preta estilo biker, com detalhes em bege nas mangas, bolsos frontais, gola ampla e fechamento em zíper.",
+        imagem: src="imagens/jaqueta.jpg",
+        personalizavel: false
+    },
+
+     {
+        id: 10,
+        nome: "Vestido Preto e Branco",
+        publico: "feminino",
+        categoria: "vestido",
+        preco: 42.00,
+        descricao: "Vestido preto e branco com mangas bufantes, gola boneca, colete sobreposto e saia plissada com detalhes de teclas de piano.",
+        imagem: src="imagens/pretoBranco.jpg",
+        personalizavel: false
+    },
+
+    {
+        id: 11,
+        nome: "Saia Longa xadrex",
+        publico: "feminino",
+        categoria: "saias",
+        preco: 25.00,
+        descricao: "Saia xadrez em tons de preto e cinza, com modelagem evasê, camadas sobrepostas e detalhe de amarração na cintura.",
+        imagem: src="imagens/saiaLonga.jpg",
+        personalizavel: false
+    },
 
 ];
 
